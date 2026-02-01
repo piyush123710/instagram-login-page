@@ -1,14 +1,17 @@
-Instagram Login Page (React Clone)
+Instagram Login Page – React Frontend Project
 
--This project is a responsive Instagram Login Page UI clone developed using React.js and CSS as part of a frontend skill-building and UI replication exercise.
--The goal of this project is to demonstrate clean component structure, responsive design, and attention to real-world UI details.
+-This project is a frontend UI clone of the Instagram Login Page, developed using React.js and CSS.
+-It is designed to demonstrate real-world UI replication, responsive web design, and clean component-based architecture commonly expected in professional frontend roles.
+-The focus of this project is UI accuracy, code quality, and responsiveness, rather than backend authentication.
 
 Tech Stack:
+
 - React.js
 - CSS3
 - JavaScript (ES6+)
 
 Features:
+
 - Instagram-inspired UI
 - Fully responsive design
 - Login form with inputs
@@ -16,30 +19,40 @@ Features:
 - App store buttons
 - Clean footer
 
-Setup Instructions:
--git clone https://github.com/your-username/instagram-login-clone.git
--cd instagram-login-clone
--npm install
--npm run dev
-
-Project Structure:
-src/
- ├── components/
- │    └── InstagramLogin.jsx
- └── styles/
-      └── InstagramLogin.css
-
 Learning Outcomes:
 
--Improved React component structuring
--Hands-on responsive UI design
--Better understanding of CSS layout & flexbox
--Writing clean, production-ready UI code
--Preparing professional GitHub documentation
+- React components
+- Responsive UI
+- Clean CSS
+- Professional GitHub documentation
 
-Live Preview
+Responsive Design:
+
+-Desktop-first layout with dual-column design
+-Mobile-friendly layout
+-Phone preview section automatically hidden on smaller screens
+-Consistent spacing and typography across screen sizes
+
+
+Live Preview:
 
 Add your deployed link here (Vercel)
-
 https://instagram-login-page-zeta-dun.vercel.app/
 
+
+Installation & Local Setup:
+
+Step 1: Clone Repository
+  git clone https://github.com/your-username/instagram-login-clone.git
+
+Step 2: Navigate to Project
+  cd instagram-login-clone
+
+Step 3: Install Dependencies
+ npm install
+
+Step 4: Run Development Server
+ npm run dev
+
+Application runs on:
+👉 http://localhost:5173/ (Vite)
